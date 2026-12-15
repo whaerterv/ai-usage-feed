@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T08:45:54Z",
+ "at": "2026-12-15T09:00:19Z",
  "tools": [
   {
    "name": "Claude Code",
@@ -12,8 +12,8 @@
    "name": "Codex",
    "h5": null,
    "h5Reset": null,
-   "wk": null,
-   "wkReset": null
+   "wk": 0.0,
+   "wkReset": "2026-12-22T01:51:44Z"
   },
   {
    "name": "Gemini",
@@ -24,9 +24,9 @@
   },
   {
    "name": "Antigravity",
-   "h5": 0.0,
-   "h5Reset": "2026-12-15T13:41:46Z",
-   "wk": 56.2,
+   "h5": 0.3,
+   "h5Reset": "2026-12-15T13:46:26Z",
+   "wk": 56.3,
    "wkReset": "2026-12-20T03:36:26Z"
   },
   {

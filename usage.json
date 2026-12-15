@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T13:15:41Z",
+ "at": "2026-12-15T13:30:14Z",
  "tools": [
   {
    "name": "Claude Code",
@@ -34,8 +34,8 @@
    "h5": 0.0,
    "h5Label": "2h",
    "h5Reset": null,
-   "wk": 100.0,
-   "wkReset": "2026-12-15T13:16:01Z"
+   "wk": null,
+   "wkReset": null
   },
   {
    "name": "Muse",

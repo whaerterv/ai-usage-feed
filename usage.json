@@ -1,0 +1,48 @@
+{
+ "at": "2026-12-15T02:40:34Z",
+ "tools": [
+  {
+   "name": "Claude Code",
+   "h5": 15.0,
+   "h5Reset": "2026-12-15T07:00:00Z",
+   "wk": 50.0,
+   "wkReset": "2026-12-20T19:00:00Z"
+  },
+  {
+   "name": "Codex",
+   "h5": null,
+   "h5Reset": null,
+   "wk": 0.0,
+   "wkReset": "2026-12-22T01:51:44Z"
+  },
+  {
+   "name": "Gemini",
+   "h5": null,
+   "h5Reset": null,
+   "wk": null,
+   "wkReset": null
+  },
+  {
+   "name": "Antigravity",
+   "h5": 0.0,
+   "h5Reset": "2026-12-15T07:35:39Z",
+   "wk": 56.2,
+   "wkReset": "2026-12-20T03:36:26Z"
+  },
+  {
+   "name": "Grok",
+   "h5": 0.0,
+   "h5Label": "2h",
+   "h5Reset": null,
+   "wk": 100.0,
+   "wkReset": "2026-12-15T13:16:01Z"
+  },
+  {
+   "name": "Muse",
+   "h5": null,
+   "h5Reset": null,
+   "wk": null,
+   "wkReset": null
+  }
+ ]
+}

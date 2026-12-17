@@ -1,10 +1,10 @@
 {
- "at": "2026-12-17T20:15:47Z",
+ "at": "2026-12-17T20:32:48Z",
  "tools": [
   {
    "name": "Claude Code",
-   "h5": 0.0,
-   "h5Reset": "2026-12-17T20:20:00Z",
+   "h5": null,
+   "h5Reset": null,
    "wk": 87.0,
    "wkReset": "2026-12-20T19:00:00Z"
   },
@@ -13,7 +13,7 @@
    "h5": null,
    "h5Reset": null,
    "wk": 28.0,
-   "wkReset": "2026-12-22T01:51:45Z"
+   "wkReset": "2026-12-22T01:51:44Z"
   },
   {
    "name": "Gemini",

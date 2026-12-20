@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T00:45:49Z",
+ "at": "2026-12-20T01:00:10Z",
  "tools": [
   {
    "name": "Claude Code",
@@ -13,7 +13,7 @@
    "h5": null,
    "h5Reset": null,
    "wk": 0.0,
-   "wkReset": "2026-12-27T00:40:39Z"
+   "wkReset": "2026-12-27T00:55:37Z"
   },
   {
    "name": "Gemini",
@@ -31,8 +31,7 @@
   },
   {
    "name": "Grok",
-   "h5": 0.0,
-   "h5Label": "2h",
+   "h5": null,
    "h5Reset": null,
    "wk": 28.6,
    "wkReset": "2026-12-22T13:16:01Z"
